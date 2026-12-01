@@ -2,7 +2,6 @@
 # these aliases are automatically sourced by the ~/.bashrc file
 # to reload the aliases, run: source ~/.bashrc
 
-alias j=autojump
 alias relogin="source ~/.bashrc"
 alias vimlogin="vim ~/.bashrc && relogin"
 alias vimaliases="vim ~/.bash_aliases && relogin"
